@@ -1,38 +1,38 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-11-30T08:55:51+00:00",
+  "generated_at": "2026-12-01T16:34:25+00:00",
   "metrics": {
     "btc": {
-      "value": 59938.8,
-      "date": "2026-11-29",
+      "value": 59539.5,
+      "date": "2026-11-30",
       "freshness": "fresh",
       "source": "Coinbase BTC/USD daily",
       "max_age_days": 2
     },
     "mstr": {
-      "value": 81.62000274658203,
-      "date": "2026-11-27",
+      "value": 85.41000366210938,
+      "date": "2026-12-01",
       "freshness": "fresh",
       "source": "Yahoo Finance unofficial",
       "max_age_days": 5
     },
     "mnav": {
-      "value": 0.97,
-      "date": "2026-11-30",
+      "value": 0.94,
+      "date": "2026-12-01",
       "freshness": "fresh",
       "source": "mnav.com Strategy MSTR third-party asset-based multiple (NOT official mNAV)",
       "max_age_days": 5
     },
     "mvrv": {
-      "value": 0.221,
-      "date": "2026-11-26",
+      "value": 0.226,
+      "date": "2026-11-27",
       "freshness": "stale",
       "source": "akpasz/btc-data Coin Metrics reconstructed",
       "max_age_days": 3
     },
     "ratio": {
-      "value": 0.00134919,
-      "date": "2026-11-27",
+      "value": 0.00143451,
+      "date": "2026-12-01",
       "freshness": "fresh",
       "source": "MSTR close / previous BTC UTC close",
       "max_age_days": 5
@@ -61,24 +61,24 @@
       "id": "mnav",
       "title": "mNAV 溢價觀察",
       "status": "clear",
-      "evidence": "目前 0.97x（折價約 3%）；低於 1.50x 高溢價研究參考線。",
-      "observed_at": "2026-11-30",
+      "evidence": "目前 0.94x（折價約 6%）；低於 1.50x 高溢價研究參考線。",
+      "observed_at": "2026-12-01",
       "label": "溢價未偏高",
-      "detail": "已比對近期 36 筆同口徑觀測，未觸發高位收縮警示。"
+      "detail": "已比對近期 37 筆同口徑觀測，未觸發高位收縮警示。"
     },
     {
       "id": "ratio",
       "title": "MSTR/BTC 相對走弱",
       "status": "watch",
-      "evidence": "近20交易日變化 -19.6%",
-      "observed_at": "2026-11-27"
+      "evidence": "近20交易日變化 -18.9%",
+      "observed_at": "2026-12-01"
     },
     {
       "id": "mvrv",
       "title": "MVRV Z-Score 過熱",
       "status": "unknown",
       "evidence": "資料過期",
-      "observed_at": "2026-11-26"
+      "observed_at": "2026-11-27"
     },
     {
       "id": "weekly",
@@ -108,10 +108,6 @@
   ],
   "series": {
     "btc": [
-      [
-        "2020-11-21",
-        18721.21
-      ],
       [
         "2020-11-22",
         18437.66
@@ -8907,6 +8903,10 @@
       [
         "2026-11-29",
         59938.8
+      ],
+      [
+        "2026-11-30",
+        59539.5
       ]
     ],
     "mstr": [
@@ -11009,6 +11009,14 @@
       [
         "2026-11-27",
         81.62000274658203
+      ],
+      [
+        "2026-11-30",
+        79.55000305175781
+      ],
+      [
+        "2026-12-01",
+        85.41000366210938
       ]
     ],
     "mnav": [
@@ -11155,6 +11163,10 @@
       [
         "2026-11-30",
         0.97
+      ],
+      [
+        "2026-12-01",
+        0.94
       ]
     ],
     "mvrv": [
@@ -11261,6 +11273,10 @@
       [
         "2026-11-26",
         0.221
+      ],
+      [
+        "2026-11-27",
+        0.226
       ]
     ],
     "ratio": [
@@ -13363,6 +13379,14 @@
       [
         "2026-11-27",
         0.00134919
+      ],
+      [
+        "2026-11-30",
+        0.001327187
+      ],
+      [
+        "2026-12-01",
+        0.00143451
       ]
     ]
   },
