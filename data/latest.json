@@ -1,38 +1,38 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-01T16:34:25+00:00",
+  "generated_at": "2026-12-02T21:59:12+00:00",
   "metrics": {
     "btc": {
-      "value": 59539.5,
-      "date": "2026-11-30",
+      "value": 59626.54,
+      "date": "2026-12-01",
       "freshness": "fresh",
       "source": "Coinbase BTC/USD daily",
       "max_age_days": 2
     },
     "mstr": {
-      "value": 85.41000366210938,
-      "date": "2026-12-01",
+      "value": 83.97000122070312,
+      "date": "2026-12-02",
       "freshness": "fresh",
       "source": "Yahoo Finance unofficial",
       "max_age_days": 5
     },
     "mnav": {
-      "value": 0.94,
-      "date": "2026-12-01",
+      "value": 1.01,
+      "date": "2026-12-02",
       "freshness": "fresh",
       "source": "mnav.com Strategy MSTR third-party asset-based multiple (NOT official mNAV)",
       "max_age_days": 5
     },
     "mvrv": {
-      "value": 0.226,
-      "date": "2026-11-27",
-      "freshness": "stale",
+      "value": 0.204,
+      "date": "2026-12-01",
+      "freshness": "fresh",
       "source": "akpasz/btc-data Coin Metrics reconstructed",
       "max_age_days": 3
     },
     "ratio": {
-      "value": 0.00143451,
-      "date": "2026-12-01",
+      "value": 0.001408266,
+      "date": "2026-12-02",
       "freshness": "fresh",
       "source": "MSTR close / previous BTC UTC close",
       "max_age_days": 5
@@ -51,8 +51,8 @@
     "regime": "caution",
     "counts": {
       "watch": 2,
-      "clear": 1,
-      "unknown": 1
+      "clear": 2,
+      "unknown": 0
     },
     "method": "研究性、未經回測校準"
   },
@@ -61,24 +61,24 @@
       "id": "mnav",
       "title": "mNAV 溢價觀察",
       "status": "clear",
-      "evidence": "目前 0.94x（折價約 6%）；低於 1.50x 高溢價研究參考線。",
-      "observed_at": "2026-12-01",
+      "evidence": "目前 1.01x（溢價約 1%）；低於 1.50x 高溢價研究參考線。",
+      "observed_at": "2026-12-02",
       "label": "溢價未偏高",
-      "detail": "已比對近期 37 筆同口徑觀測，未觸發高位收縮警示。"
+      "detail": "已比對近期 38 筆同口徑觀測，未觸發高位收縮警示。"
     },
     {
       "id": "ratio",
       "title": "MSTR/BTC 相對走弱",
       "status": "watch",
-      "evidence": "近20交易日變化 -18.9%",
-      "observed_at": "2026-12-01"
+      "evidence": "近20交易日變化 -23.6%",
+      "observed_at": "2026-12-02"
     },
     {
       "id": "mvrv",
       "title": "MVRV Z-Score 過熱",
-      "status": "unknown",
-      "evidence": "資料過期",
-      "observed_at": "2026-11-27"
+      "status": "clear",
+      "evidence": "Z-Score 0.20",
+      "observed_at": "2026-12-01"
     },
     {
       "id": "weekly",
@@ -108,10 +108,6 @@
   ],
   "series": {
     "btc": [
-      [
-        "2020-11-22",
-        18437.66
-      ],
       [
         "2020-11-23",
         18384.82
@@ -8907,6 +8903,10 @@
       [
         "2026-11-30",
         59539.5
+      ],
+      [
+        "2026-12-01",
+        59626.54
       ]
     ],
     "mstr": [
@@ -11016,7 +11016,11 @@
       ],
       [
         "2026-12-01",
-        85.41000366210938
+        85.38999938964844
+      ],
+      [
+        "2026-12-02",
+        83.97000122070312
       ]
     ],
     "mnav": [
@@ -11167,6 +11171,10 @@
       [
         "2026-12-01",
         0.94
+      ],
+      [
+        "2026-12-02",
+        1.01
       ]
     ],
     "mvrv": [
@@ -11277,6 +11285,10 @@
       [
         "2026-11-27",
         0.226
+      ],
+      [
+        "2026-12-01",
+        0.204
       ]
     ],
     "ratio": [
@@ -13386,7 +13398,11 @@
       ],
       [
         "2026-12-01",
-        0.00143451
+        0.001434174
+      ],
+      [
+        "2026-12-02",
+        0.001408266
       ]
     ]
   },
