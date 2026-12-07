@@ -1,10 +1,10 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-06T08:03:52+00:00",
+  "generated_at": "2026-12-07T08:52:00+00:00",
   "metrics": {
     "btc": {
-      "value": 43023.47,
-      "date": "2026-12-05",
+      "value": 46390.51,
+      "date": "2026-12-06",
       "freshness": "fresh",
       "source": "Coinbase BTC/USD daily",
       "max_age_days": 2
@@ -17,16 +17,16 @@
       "max_age_days": 5
     },
     "mnav": {
-      "value": 1.12,
-      "date": "2026-12-06",
+      "value": 1.02,
+      "date": "2026-12-07",
       "freshness": "fresh",
       "source": "mnav.com Strategy MSTR third-party asset-based multiple (NOT official mNAV)",
       "max_age_days": 5
     },
     "mvrv": {
-      "value": 0.206,
-      "date": "2026-12-02",
-      "freshness": "stale",
+      "value": -0.211,
+      "date": "2026-12-05",
+      "freshness": "fresh",
       "source": "akpasz/btc-data Coin Metrics reconstructed",
       "max_age_days": 3
     },
@@ -39,20 +39,20 @@
     }
   },
   "weekly": {
-    "date": "2026-11-29",
-    "close": 59938.8,
+    "date": "2026-12-06",
+    "close": 46390.51,
     "sma": {
-      "50": 73841.2,
-      "200": 68348.89,
-      "300": 57828.45
+      "50": 72996.21,
+      "200": 68466.16,
+      "300": 57813.15
     }
   },
   "summary": {
     "regime": "caution",
     "counts": {
       "watch": 2,
-      "clear": 1,
-      "unknown": 1
+      "clear": 2,
+      "unknown": 0
     },
     "method": "研究性、未經回測校準"
   },
@@ -61,8 +61,8 @@
       "id": "mnav",
       "title": "mNAV 溢價觀察",
       "status": "clear",
-      "evidence": "目前 1.12x（溢價約 12%）；低於 1.50x 高溢價研究參考線。",
-      "observed_at": "2026-12-06",
+      "evidence": "目前 1.02x（溢價約 2%）；低於 1.50x 高溢價研究參考線。",
+      "observed_at": "2026-12-07",
       "label": "溢價未偏高",
       "detail": "已比對近期 39 筆同口徑觀測，未觸發高位收縮警示。"
     },
@@ -76,16 +76,16 @@
     {
       "id": "mvrv",
       "title": "MVRV Z-Score 過熱",
-      "status": "unknown",
-      "evidence": "資料過期",
-      "observed_at": "2026-12-02"
+      "status": "clear",
+      "evidence": "Z-Score -0.21",
+      "observed_at": "2026-12-05"
     },
     {
       "id": "weekly",
       "title": "BTC 週線低於50W MA",
       "status": "watch",
-      "evidence": "週收盤 59939，50W MA 73841",
-      "observed_at": "2026-11-29"
+      "evidence": "週收盤 46391，50W MA 72996",
+      "observed_at": "2026-12-06"
     }
   ],
   "health": [
@@ -108,10 +108,6 @@
   ],
   "series": {
     "btc": [
-      [
-        "2020-11-27",
-        17153.95
-      ],
       [
         "2020-11-28",
         17739.85
@@ -8907,6 +8903,10 @@
       [
         "2026-12-05",
         43023.47
+      ],
+      [
+        "2026-12-06",
+        46390.51
       ]
     ],
     "mstr": [
@@ -11195,6 +11195,10 @@
       [
         "2026-12-06",
         1.12
+      ],
+      [
+        "2026-12-07",
+        1.02
       ]
     ],
     "mvrv": [
@@ -11313,6 +11317,10 @@
       [
         "2026-12-02",
         0.206
+      ],
+      [
+        "2026-12-05",
+        -0.211
       ]
     ],
     "ratio": [
