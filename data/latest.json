@@ -1,24 +1,24 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-16T11:54:32+00:00",
+  "generated_at": "2026-12-17T06:29:29+00:00",
   "metrics": {
     "btc": {
-      "value": 44237.8,
-      "date": "2026-12-15",
+      "value": 43982.33,
+      "date": "2026-12-16",
       "freshness": "fresh",
       "source": "Coinbase BTC/USD daily",
       "max_age_days": 2
     },
     "mstr": {
-      "value": 57.470001220703125,
-      "date": "2026-12-15",
+      "value": 53.630001068115234,
+      "date": "2026-12-16",
       "freshness": "fresh",
       "source": "Yahoo Finance unofficial",
       "max_age_days": 5
     },
     "mnav": {
-      "value": 1.06,
-      "date": "2026-12-16",
+      "value": 0.98,
+      "date": "2026-12-17",
       "freshness": "fresh",
       "source": "mnav.com Strategy MSTR third-party asset-based multiple (NOT official mNAV)",
       "max_age_days": 5
@@ -31,8 +31,8 @@
       "max_age_days": 3
     },
     "ratio": {
-      "value": 0.001257479,
-      "date": "2026-12-15",
+      "value": 0.001212312,
+      "date": "2026-12-16",
       "freshness": "fresh",
       "source": "MSTR close / previous BTC UTC close",
       "max_age_days": 5
@@ -61,8 +61,8 @@
       "id": "mnav",
       "title": "mNAV 溢價觀察",
       "status": "clear",
-      "evidence": "目前 1.06x（溢價約 6%）；低於 1.50x 高溢價研究參考線。",
-      "observed_at": "2026-12-16",
+      "evidence": "目前 0.98x（折價約 2%）；低於 1.50x 高溢價研究參考線。",
+      "observed_at": "2026-12-17",
       "label": "溢價未偏高",
       "detail": "已比對近期 39 筆同口徑觀測，未觸發高位收縮警示。"
     },
@@ -70,8 +70,8 @@
       "id": "ratio",
       "title": "MSTR/BTC 相對走弱",
       "status": "watch",
-      "evidence": "近20交易日變化 -15.5%",
-      "observed_at": "2026-12-15"
+      "evidence": "近20交易日變化 -12.9%",
+      "observed_at": "2026-12-16"
     },
     {
       "id": "mvrv",
@@ -108,10 +108,6 @@
   ],
   "series": {
     "btc": [
-      [
-        "2020-12-07",
-        19177.71
-      ],
       [
         "2020-12-08",
         18316.22
@@ -8907,6 +8903,10 @@
       [
         "2026-12-15",
         44237.8
+      ],
+      [
+        "2026-12-16",
+        43982.33
       ]
     ],
     "mstr": [
@@ -11056,7 +11056,11 @@
       ],
       [
         "2026-12-15",
-        57.470001220703125
+        56.7599983215332
+      ],
+      [
+        "2026-12-16",
+        53.630001068115234
       ]
     ],
     "mnav": [
@@ -11263,6 +11267,10 @@
       [
         "2026-12-16",
         1.06
+      ],
+      [
+        "2026-12-17",
+        0.98
       ]
     ],
     "mvrv": [
@@ -13546,7 +13554,11 @@
       ],
       [
         "2026-12-15",
-        0.001257479
+        0.001241944
+      ],
+      [
+        "2026-12-16",
+        0.001212312
       ]
     ]
   },
