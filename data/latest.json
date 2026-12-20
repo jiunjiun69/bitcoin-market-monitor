@@ -1,10 +1,10 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-19T05:40:09+00:00",
+  "generated_at": "2026-12-20T05:33:55+00:00",
   "metrics": {
     "btc": {
-      "value": 45696.65,
-      "date": "2026-12-18",
+      "value": 47045.29,
+      "date": "2026-12-19",
       "freshness": "fresh",
       "source": "Coinbase BTC/USD daily",
       "max_age_days": 2
@@ -17,8 +17,8 @@
       "max_age_days": 5
     },
     "mnav": {
-      "value": 0.99,
-      "date": "2026-12-19",
+      "value": 1.01,
+      "date": "2026-12-20",
       "freshness": "fresh",
       "source": "mnav.com Strategy MSTR third-party asset-based multiple (NOT official mNAV)",
       "max_age_days": 5
@@ -61,8 +61,8 @@
       "id": "mnav",
       "title": "mNAV 溢價觀察",
       "status": "clear",
-      "evidence": "目前 0.99x（折價約 1%）；低於 1.50x 高溢價研究參考線。",
-      "observed_at": "2026-12-19",
+      "evidence": "目前 1.01x（溢價約 1%）；低於 1.50x 高溢價研究參考線。",
+      "observed_at": "2026-12-20",
       "label": "溢價未偏高",
       "detail": "已比對近期 39 筆同口徑觀測，未觸發高位收縮警示。"
     },
@@ -108,10 +108,6 @@
   ],
   "series": {
     "btc": [
-      [
-        "2020-12-10",
-        18253.44
-      ],
       [
         "2020-12-11",
         18042.15
@@ -8907,6 +8903,10 @@
       [
         "2026-12-18",
         45696.65
+      ],
+      [
+        "2026-12-19",
+        47045.29
       ]
     ],
     "mstr": [
@@ -11287,6 +11287,10 @@
       [
         "2026-12-19",
         0.99
+      ],
+      [
+        "2026-12-20",
+        1.01
       ]
     ],
     "mvrv": [
