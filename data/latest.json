@@ -1,10 +1,10 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-27T06:24:46+00:00",
+  "generated_at": "2026-12-28T07:18:39+00:00",
   "metrics": {
     "btc": {
-      "value": 49303.86,
-      "date": "2026-12-26",
+      "value": 49249.08,
+      "date": "2026-12-27",
       "freshness": "fresh",
       "source": "Coinbase BTC/USD daily",
       "max_age_days": 2
@@ -17,8 +17,8 @@
       "max_age_days": 5
     },
     "mnav": {
-      "value": 1.01,
-      "date": "2026-12-27",
+      "value": 1.04,
+      "date": "2026-12-28",
       "freshness": "fresh",
       "source": "mnav.com Strategy MSTR third-party asset-based multiple (NOT official mNAV)",
       "max_age_days": 5
@@ -39,12 +39,12 @@
     }
   },
   "weekly": {
-    "date": "2026-12-20",
-    "close": 46402.85,
+    "date": "2026-12-27",
+    "close": 49249.08,
     "sma": {
-      "50": 71288.21,
-      "200": 68705.66,
-      "300": 57738.6
+      "50": 70455.75,
+      "200": 68834.12,
+      "300": 57716.84
     }
   },
   "summary": {
@@ -61,10 +61,10 @@
       "id": "mnav",
       "title": "mNAV 溢價觀察",
       "status": "clear",
-      "evidence": "目前 1.01x（溢價約 1%）；低於 1.50x 高溢價研究參考線。",
-      "observed_at": "2026-12-27",
+      "evidence": "目前 1.04x（溢價約 4%）；低於 1.50x 高溢價研究參考線。",
+      "observed_at": "2026-12-28",
       "label": "溢價未偏高",
-      "detail": "已比對近期 39 筆同口徑觀測，未觸發高位收縮警示。"
+      "detail": "已比對近期 40 筆同口徑觀測，未觸發高位收縮警示。"
     },
     {
       "id": "ratio",
@@ -84,8 +84,8 @@
       "id": "weekly",
       "title": "BTC 週線低於50W MA",
       "status": "watch",
-      "evidence": "週收盤 46403，50W MA 71288",
-      "observed_at": "2026-12-20"
+      "evidence": "週收盤 49249，50W MA 70456",
+      "observed_at": "2026-12-27"
     }
   ],
   "health": [
@@ -108,10 +108,6 @@
   ],
   "series": {
     "btc": [
-      [
-        "2020-12-18",
-        23137.76
-      ],
       [
         "2020-12-19",
         23849.99
@@ -8907,6 +8903,10 @@
       [
         "2026-12-26",
         49303.86
+      ],
+      [
+        "2026-12-27",
+        49249.08
       ]
     ],
     "mstr": [
@@ -11335,6 +11335,10 @@
       [
         "2026-12-27",
         1.01
+      ],
+      [
+        "2026-12-28",
+        1.04
       ]
     ],
     "mvrv": [
