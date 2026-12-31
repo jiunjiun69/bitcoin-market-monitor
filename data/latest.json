@@ -1,24 +1,24 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-30T07:07:45+00:00",
+  "generated_at": "2026-12-31T07:11:34+00:00",
   "metrics": {
     "btc": {
-      "value": 48029.25,
-      "date": "2026-12-29",
+      "value": 49949.03,
+      "date": "2026-12-30",
       "freshness": "fresh",
       "source": "Coinbase BTC/USD daily",
       "max_age_days": 2
     },
     "mstr": {
-      "value": 62.61000061035156,
-      "date": "2026-12-29",
+      "value": 62.41999816894531,
+      "date": "2026-12-30",
       "freshness": "fresh",
       "source": "Yahoo Finance unofficial",
       "max_age_days": 5
     },
     "mnav": {
-      "value": 0.99,
-      "date": "2026-12-30",
+      "value": 0.95,
+      "date": "2026-12-31",
       "freshness": "fresh",
       "source": "mnav.com Strategy MSTR third-party asset-based multiple (NOT official mNAV)",
       "max_age_days": 5
@@ -31,8 +31,8 @@
       "max_age_days": 3
     },
     "ratio": {
-      "value": 0.001278681,
-      "date": "2026-12-29",
+      "value": 0.001299625,
+      "date": "2026-12-30",
       "freshness": "fresh",
       "source": "MSTR close / previous BTC UTC close",
       "max_age_days": 5
@@ -50,8 +50,8 @@
   "summary": {
     "regime": "caution",
     "counts": {
-      "watch": 2,
-      "clear": 1,
+      "watch": 1,
+      "clear": 2,
       "unknown": 1
     },
     "method": "研究性、未經回測校準"
@@ -61,17 +61,17 @@
       "id": "mnav",
       "title": "mNAV 溢價觀察",
       "status": "clear",
-      "evidence": "目前 0.99x（折價約 1%）；低於 1.50x 高溢價研究參考線。",
-      "observed_at": "2026-12-30",
+      "evidence": "目前 0.95x（折價約 5%）；低於 1.50x 高溢價研究參考線。",
+      "observed_at": "2026-12-31",
       "label": "溢價未偏高",
       "detail": "已比對近期 40 筆同口徑觀測，未觸發高位收縮警示。"
     },
     {
       "id": "ratio",
       "title": "MSTR/BTC 相對走弱",
-      "status": "watch",
-      "evidence": "近20交易日變化 -10.8%",
-      "observed_at": "2026-12-29"
+      "status": "clear",
+      "evidence": "近20交易日變化 -7.7%",
+      "observed_at": "2026-12-30"
     },
     {
       "id": "mvrv",
@@ -108,10 +108,6 @@
   ],
   "series": {
     "btc": [
-      [
-        "2020-12-21",
-        22729.4
-      ],
       [
         "2020-12-22",
         23823.27
@@ -8907,6 +8903,10 @@
       [
         "2026-12-29",
         48029.25
+      ],
+      [
+        "2026-12-30",
+        49949.03
       ]
     ],
     "mstr": [
@@ -11093,6 +11093,10 @@
       [
         "2026-12-29",
         62.61000061035156
+      ],
+      [
+        "2026-12-30",
+        62.41999816894531
       ]
     ],
     "mnav": [
@@ -11355,6 +11359,10 @@
       [
         "2026-12-30",
         0.99
+      ],
+      [
+        "2026-12-31",
+        0.95
       ]
     ],
     "mvrv": [
@@ -13675,6 +13683,10 @@
       [
         "2026-12-29",
         0.001278681
+      ],
+      [
+        "2026-12-30",
+        0.001299625
       ]
     ]
   },
